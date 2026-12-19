@@ -4,10 +4,12 @@ Cybersecurity and AI security internships and co-ops for summer 2027, updated ev
 
 Looking for full-time jobs out of school? See [New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/infosecjobsio/New-Grad-2027-Cybersecurity-AI-Security).
 
-Last updated Dec 18, 2026.
+Last updated Dec 19, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
+| Ambiq Micro | MCU Software Security Summer Intern | Austin, TX | [Apply](https://infosecjobs.io/j/264d08/gh) | Dec 18 |
+| Tanium | AI Data Scientist Intern – Summer 2027 | Durham, NC \(Hybrid\) \+1 more | [Apply](https://infosecjobs.io/j/109c27/gh) | Dec 18 |
 | Braze | Application Security Intern | New York City | [Apply](https://infosecjobs.io/j/baa4f5/gh) | Dec 18 |
 | GoFundMe | Infrastructure Security Intern \(2027\) | San Francisco, CA | [Apply](https://infosecjobs.io/j/70f25d/gh) | Dec 18 |
 | Clera | AI Engineering Intern | Munich | [Apply](https://infosecjobs.io/j/36b95e/gh) | Dec 17 |
@@ -20,7 +22,6 @@ Last updated Dec 18, 2026.
 | Atoms | AI Research Intern \(PhD\) | San Francisco, CA | [Apply](https://infosecjobs.io/j/c8b370/gh) | Dec 11 |
 | Blue Sky Innovators | DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible | Reston, VA | [Apply](https://infosecjobs.io/j/d2170c/gh) | Dec 11 |
 | Cambridge Consultants | RF Engineering Internship – Defence \& Security – 12 months \(2027 start\) | United Kingdom | [Apply](https://infosecjobs.io/j/62ead0/gh) | Dec 11 |
-| SAIC | SOC AI Cybersecurity Intern | United States | [Apply](https://infosecjobs.io/j/24cabf/gh) | Dec 11 |
 | Planet | Intern, Software Engineer – Enterprise AI | San Francisco, CA | [Apply](https://infosecjobs.io/j/f53836/gh) | Dec 11 |
 | Celonis | Summernaut Program – AI \& Management Consulting \(Value Engineering\) Summer Intern | New York, US, NY | [Apply](https://infosecjobs.io/j/92af30/gh) | Dec 10 |
 | Plaud | Applied AI Engineer Intern SG | Singapore | [Apply](https://infosecjobs.io/j/b7d39f/gh) | Dec 9 |
@@ -159,6 +160,7 @@ Last updated Dec 18, 2026.
 | Galaxy | 2027 Finance \(Internal Audit\) Intern – NYC | New York | [Apply](https://infosecjobs.io/j/27783b/gh) | Nov 20 |
 | Coinbase | Internal Audit Intern | Hybrid – New York, NY | [Apply](https://infosecjobs.io/j/9c1ba8/gh) | Nov 20 |
 | Figma | PhD Intern, Security Engineer \(2027\) | San Francisco, CA \+1 more | [Apply](https://infosecjobs.io/j/304f39/gh) | Nov 20 |
+| SAIC | ~~SOC AI Cybersecurity Intern~~ | United States | Closed | Dec 11 |
 | Sophos | ~~Threat Analyst Intern~~ | India | Closed | Dec 11 |
 | Atoms | ~~AI Research Intern \(BS/MS\)~~ | Mountain View, CA | Closed | Dec 11 |
 | Salesforce | ~~Summer 2027 Intern – DevOps Engineer – Security \& Government~~ | California – San Francisco \+1 more | Closed | Dec 10 |

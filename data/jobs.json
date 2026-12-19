@@ -1,5 +1,23 @@
 [
  {
+  "id": "mcu-software-security-summer-intern-at-ambiq-micro-264d08",
+  "company": "Ambiq Micro",
+  "title": "MCU Software Security Summer Intern",
+  "location": "Austin, TX",
+  "url": "https://infosecjobs.io/jobs/mcu-software-security-summer-intern-at-ambiq-micro-264d08",
+  "posted": "2026-12-18",
+  "closed": null
+ },
+ {
+  "id": "ai-data-scientist-intern-summer-2027-at-tanium-109c27",
+  "company": "Tanium",
+  "title": "AI Data Scientist Intern – Summer 2027",
+  "location": "Durham, NC (Hybrid) +1 more",
+  "url": "https://infosecjobs.io/jobs/ai-data-scientist-intern-summer-2027-at-tanium-109c27",
+  "posted": "2026-12-18",
+  "closed": null
+ },
+ {
   "id": "application-security-intern-at-braze-baa4f5",
   "company": "Braze",
   "title": "Application Security Intern",
@@ -104,15 +122,6 @@
   "title": "RF Engineering Internship – Defence & Security – 12 months (2027 start)",
   "location": "United Kingdom",
   "url": "https://infosecjobs.io/jobs/rf-engineering-internship-defence-security-12-months-2027-start-at-cambridge-consultants-62ead0",
-  "posted": "2026-12-11",
-  "closed": null
- },
- {
-  "id": "soc-ai-cybersecurity-intern-at-saic-24cabf",
-  "company": "SAIC",
-  "title": "SOC AI Cybersecurity Intern",
-  "location": "United States",
-  "url": "https://infosecjobs.io/jobs/soc-ai-cybersecurity-intern-at-saic-24cabf",
   "posted": "2026-12-11",
   "closed": null
  },
@@ -1357,6 +1366,15 @@
   "url": "https://infosecjobs.io/jobs/phd-intern-security-engineer-2027-at-figma-304f39",
   "posted": "2026-11-20",
   "closed": null
+ },
+ {
+  "id": "soc-ai-cybersecurity-intern-at-saic-24cabf",
+  "company": "SAIC",
+  "title": "SOC AI Cybersecurity Intern",
+  "location": "United States",
+  "url": "https://infosecjobs.io/jobs/soc-ai-cybersecurity-intern-at-saic-24cabf",
+  "posted": "2026-12-11",
+  "closed": "2026-12-19"
  },
  {
   "id": "threat-analyst-intern-at-sophos-c01c21",
