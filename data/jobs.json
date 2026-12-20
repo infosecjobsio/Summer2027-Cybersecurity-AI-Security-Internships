@@ -1386,15 +1386,6 @@
   "closed": "2026-12-18"
  },
  {
-  "id": "ai-research-intern-bs-ms-at-atoms-1445d5",
-  "company": "Atoms",
-  "title": "AI Research Intern (BS/MS)",
-  "location": "Mountain View, CA",
-  "url": "https://infosecjobs.io/jobs/ai-research-intern-bs-ms-at-atoms-1445d5",
-  "posted": "2026-12-11",
-  "closed": "2026-12-15"
- },
- {
   "id": "summer-2027-intern-devops-engineer-security-government-at-salesforce-65eb9d",
   "company": "Salesforce",
   "title": "Summer 2027 Intern – DevOps Engineer – Security & Government",
@@ -1440,15 +1431,6 @@
   "closed": "2026-12-16"
  },
  {
-  "id": "research-intern-inference-summer-2027-at-together-ai-cf5242",
-  "company": "Together AI",
-  "title": "Research Intern, Inference (Summer 2027)",
-  "location": "San Francisco",
-  "url": "https://infosecjobs.io/jobs/research-intern-inference-summer-2027-at-together-ai-cf5242",
-  "posted": "2026-12-07",
-  "closed": "2026-12-15"
- },
- {
   "id": "ai-developer-intern-finance-at-terrapower-2b9a46",
   "company": "TerraPower",
   "title": "AI Developer Intern – Finance",
@@ -1474,15 +1456,6 @@
   "url": "https://infosecjobs.io/jobs/software-engineer-intern-machine-learning-summer-2027-early-career-at-affirm-273487",
   "posted": "2026-12-02",
   "closed": "2026-12-18"
- },
- {
-  "id": "software-engineering-internship-ci-ai-security-engineering-factory-at-pennylane-90d20c",
-  "company": "Pennylane",
-  "title": "Software Engineering Internship (CI, AI Security & Engineering Factory)",
-  "location": "Paris offices +2 more",
-  "url": "https://infosecjobs.io/jobs/software-engineering-internship-ci-ai-security-engineering-factory-at-pennylane-90d20c",
-  "posted": "2026-12-02",
-  "closed": "2026-12-15"
  },
  {
   "id": "engints1-devsecops-intern-at-pebl-849322",
@@ -1521,15 +1494,6 @@
   "closed": "2026-12-16"
  },
  {
-  "id": "2027-internship-onboard-infrastructure-engineer-ml-inference-at-bedrock-robotics-7c524c",
-  "company": "Bedrock Robotics",
-  "title": "2027 Internship Onboard Infrastructure Engineer, ML Inference",
-  "location": "San Francisco, CA",
-  "url": "https://infosecjobs.io/jobs/2027-internship-onboard-infrastructure-engineer-ml-inference-at-bedrock-robotics-7c524c",
-  "posted": "2026-11-21",
-  "closed": "2026-12-15"
- },
- {
   "id": "internal-audit-analytics-intern-at-coinbase-1fd13b",
   "company": "Coinbase",
   "title": "Internal Audit Analytics Intern",
@@ -1537,14 +1501,5 @@
   "url": "https://infosecjobs.io/jobs/internal-audit-analytics-intern-at-coinbase-1fd13b",
   "posted": "2026-11-20",
   "closed": "2026-12-16"
- },
- {
-  "id": "cloud-security-intern-at-tanium-d59ad1",
-  "company": "Tanium",
-  "title": "Cloud Security Intern",
-  "location": "Durham, NC (Hybrid)",
-  "url": "https://infosecjobs.io/jobs/cloud-security-intern-at-tanium-d59ad1",
-  "posted": "2026-11-20",
-  "closed": "2026-12-15"
  }
 ]
