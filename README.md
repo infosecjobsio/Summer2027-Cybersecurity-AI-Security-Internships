@@ -4,10 +4,11 @@ Cybersecurity and AI security internships and co-ops for summer 2027, updated ev
 
 Looking for full-time jobs out of school? See [New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/infosecjobsio/New-Grad-2027-Cybersecurity-AI-Security).
 
-Last updated Dec 22, 2026.
+Last updated Dec 23, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
+| Robinhood | Security Risk Management Intern \(Summer 2027\) | Menlo Park, CA | [Apply](https://infosecjobs.io/j/c19559/gh) | Dec 22 |
 | Motional | 2027 Research Engineering Intern – PhD – Infrastructure \(ML Evaluation\) | Boston, MA \+1 more | [Apply](https://infosecjobs.io/j/46a241/gh) | Dec 21 |
 | Airbnb | Data Science Intern, Guest \& Host \(PhD\) | San Francisco, CA | [Apply](https://infosecjobs.io/j/429441/gh) | Dec 21 |
 | The New York Times | Program Operations Intern, Global Security | New York, NY | [Apply](https://infosecjobs.io/j/13c17a/gh) | Dec 21 |
@@ -48,7 +49,6 @@ Last updated Dec 22, 2026.
 | Heartflow | Information Security Analyst Intern \(Summer 2027\) | San Francisco, CA | [Apply](https://infosecjobs.io/j/433e5a/gh) | Dec 8 |
 | Copart | Vulnerability Management Engineering Intern | Dallas, TX – Headquarters | [Apply](https://infosecjobs.io/j/dfc17b/gh) | Dec 8 |
 | Qube Research \& Technologies | 2027 – Internship, Data Scientist | Hong Kong, Singapore | [Apply](https://infosecjobs.io/j/f73d36/gh) | Dec 8 |
-| Waymo | 2027 Summer Intern, MS/PhD, Waymo Planner Technology – Machine Learning Engineer | Mountain View, CA | [Apply](https://infosecjobs.io/j/a689c5/gh) | Dec 7 |
 | Pinterest | Software Engineer Intern, AI Enablement \(USA\) | San Francisco, CA \+1 more | [Apply](https://infosecjobs.io/j/655aa4/gh) | Dec 7 |
 | iCapital | Data Governance, Engineering and Analytics – Summer 2027 Intern | New York, NY | [Apply](https://infosecjobs.io/j/8cc004/gh) | Dec 7 |
 | Rescale | Intern – Software Engineer, AI | Remote \(United States\) | [Apply](https://infosecjobs.io/j/06bfdc/gh) | Dec 4 |
@@ -65,7 +65,6 @@ Last updated Dec 22, 2026.
 | Zoox | PhD Data Scientist Intern \[Summer 2027\] | Foster City, CA | [Apply](https://infosecjobs.io/j/2d6533/gh) | Dec 1 |
 | CloudSEK | Customer Threat Advisor – Intern \(Offensive\) | Bengaluru, Karnataka, India | [Apply](https://infosecjobs.io/j/5b1976/gh) | Nov 29 |
 | Celonis | Intern AI Solutions \& Value Engineering \(Agentic Customer Journey\) | Madrid, Spain | [Apply](https://infosecjobs.io/j/400911/gh) | Nov 29 |
-| Bybit | Governance Intern / Business Manager | Remote \(Europe\) | [Apply](https://infosecjobs.io/j/a1d051/gh) | Nov 26 |
 | Coinbase | Security Engineer Intern | Hybrid – New York, NY | [Apply](https://infosecjobs.io/j/7e7152/gh) | Nov 25 |
 | Zoox | AI Engineering Intern, Operational Safety \[Summer 2027\] | Foster City, CA | [Apply](https://infosecjobs.io/j/f3c8bc/gh) | Nov 24 |
 | Illumio | Engineering Intern, Security Platforms | Sunnyvale, California – HQ | [Apply](https://infosecjobs.io/j/3999fa/gh) | Nov 24 |
@@ -73,7 +72,6 @@ Last updated Dec 22, 2026.
 | Minitab | Cybersecurity Intern \(Summer 2027\) | State College, PA | [Apply](https://infosecjobs.io/j/ee4208/gh) | Nov 21 |
 | Maki | Workplace \& Security Engineer – Final Year Intern | Paris | [Apply](https://infosecjobs.io/j/723c01/gh) | Nov 21 |
 | Cylake | Security Research Intern \(2027 Masters/PhD\) | Sunnyvale | [Apply](https://infosecjobs.io/j/135609/gh) | Nov 21 |
-| Escape | DevSecOps Engineer – Final year Internship – Stage PFE | Paris Office | [Apply](https://infosecjobs.io/j/d14068/gh) | Nov 21 |
 | Exponential | Research Intern – AI Security | Tübingen \+2 more | [Apply](https://infosecjobs.io/j/d1ebca/gh) | Nov 21 |
 | Trace3 | Security Intern | Irvine, CA | [Apply](https://infosecjobs.io/j/5c8014/gh) | Nov 21 |
 | Stratolaunch | Security Intern- Summer 2027 | Mojave, CA | [Apply](https://infosecjobs.io/j/6c9dde/gh) | Nov 21 |
@@ -84,7 +82,6 @@ Last updated Dec 22, 2026.
 | Qube Research \& Technologies | 2027 – Internship, Security Engineer | Hong Kong | [Apply](https://infosecjobs.io/j/a88587/gh) | Nov 21 |
 | Metrea | Engineering CoOp | Victor, NY | [Apply](https://infosecjobs.io/j/752ba0/gh) | Nov 21 |
 | Lightmatter | IT and Security Intern – Summer 2027 | Boston, MA | [Apply](https://infosecjobs.io/j/77bc6b/gh) | Nov 21 |
-| Lila Sciences | Co-Op, IT/OT Security Analyst | Cambridge, MA USA | [Apply](https://infosecjobs.io/j/808db4/gh) | Nov 21 |
 | Lila Sciences | Co-op, Software, Applied AI Platform Engineer | San Francisco, CA USA | [Apply](https://infosecjobs.io/j/338a78/gh) | Nov 21 |
 | Langan Engineering \& Environmental Services | Intern/Co-op – Cyber Security \(Spring \& Summer 2027\) | Parsippany, NJ | [Apply](https://infosecjobs.io/j/b98308/gh) | Nov 21 |
 | iCapital | Enterprise Initiatives and Governance – Summer 2027 Intern | New York, NY | [Apply](https://infosecjobs.io/j/9ce079/gh) | Nov 21 |
@@ -121,7 +118,6 @@ Last updated Dec 22, 2026.
 | Bedrock Robotics | 2027 Internship Simulation Engineer, Neural Rendering | San Francisco, CA | [Apply](https://infosecjobs.io/j/dce6cb/gh) | Nov 21 |
 | Bedrock Robotics | 2027 Internship Safety Engineer, Agentic Safety Case Assessment | San Francisco, CA | [Apply](https://infosecjobs.io/j/481498/gh) | Nov 21 |
 | Bedrock Robotics | 2027 Internship Behavior Machine Learning Engineer, World Models | San Francisco, CA | [Apply](https://infosecjobs.io/j/62e3b9/gh) | Nov 21 |
-| Barnes | 2027 BT RISE Internship – Information Security | Indianapolis | [Apply](https://infosecjobs.io/j/4c4be4/gh) | Nov 21 |
 | Alan | Security Associate – Internship | Paris | [Apply](https://infosecjobs.io/j/aa87b8/gh) | Nov 21 |
 | Palantir | Software Engineer, Internship – Sovereign AI Systems | New York, NY \+1 more | [Apply](https://infosecjobs.io/j/4d0804/gh) | Nov 21 |
 | Waymo | 2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency | Mountain View, CA | [Apply](https://infosecjobs.io/j/5ff516/gh) | Nov 21 |
@@ -154,23 +150,24 @@ Last updated Dec 22, 2026.
 | Two Six Technologies | Security Operations Intern | Arlington, VA | [Apply](https://infosecjobs.io/j/196722/gh) | Nov 20 |
 | Varda Space Industries | Cybersecurity Internship – Summer 2027 | El Segundo, CA | [Apply](https://infosecjobs.io/j/4332f7/gh) | Nov 20 |
 | Tanium | Security Engineering Intern | Durham, NC \(Hybrid\) | [Apply](https://infosecjobs.io/j/d59ad1/gh) | Nov 20 |
-| Verkada | Security Software Engineering Intern 2027 | San Mateo, CA United States | [Apply](https://infosecjobs.io/j/5c49e8/gh) | Nov 20 |
+| Sezzle | Fraud Operations Intern \(Estágio em Prevenção a Fraudes\) | Brazil | [Apply](https://infosecjobs.io/j/1463b4/gh) | Nov 20 |
 | Riot Games | Anti-Cheat Engineering Intern \(Masters/PhD\) – Summer 2027 | Los Angeles | [Apply](https://infosecjobs.io/j/45a178/gh) | Nov 20 |
 | Galaxy | 2027 Finance \(Internal Audit\) Intern – NYC | New York | [Apply](https://infosecjobs.io/j/27783b/gh) | Nov 20 |
 | Coinbase | Internal Audit Intern | Hybrid – New York, NY | [Apply](https://infosecjobs.io/j/9c1ba8/gh) | Nov 20 |
 | Figma | PhD Intern, Security Engineer \(2027\) | San Francisco, CA \+1 more | [Apply](https://infosecjobs.io/j/304f39/gh) | Nov 20 |
 | SAIC | ~~SOC AI Cybersecurity Intern~~ | United States | Closed | Dec 11 |
-| Sophos | ~~Threat Analyst Intern~~ | India | Closed | Dec 11 |
-| Navy Federal Credit Union | ~~Summer Associate Internship \(Zero Trust Information Security Analyst\)~~ | Vienna, VA \+1 more | Closed | Dec 9 |
 | Waymo | ~~2027 Summer Intern, BS/MS, Machine Learning Engineer~~ | Mountain View, CA | Closed | Dec 8 |
+| Waymo | ~~2027 Summer Intern, MS/PhD, Waymo Planner Technology – Machine Learning Engineer~~ | Mountain View, CA | Closed | Dec 7 |
 | ENSCO | ~~Information Security Intern~~ | Melbourne, FL | Closed | Dec 2 |
-| Affirm | ~~Software Engineer Intern – Machine Learning \(Summer 2027\), Early Career~~ | San Francisco, CA | Closed | Dec 2 |
+| Bybit | ~~Governance Intern / Business Manager~~ | Remote \(Europe\) | Closed | Nov 26 |
+| Escape | ~~DevSecOps Engineer – Final year Internship – Stage PFE~~ | Paris Office | Closed | Nov 21 |
+| Lila Sciences | ~~Co-Op, IT/OT Security Analyst~~ | Cambridge, MA USA | Closed | Nov 21 |
+| Barnes | ~~2027 BT RISE Internship – Information Security~~ | Indianapolis | Closed | Nov 21 |
 | TRAXION | ~~Cybersecurity \(IAM\) Assessment Internship~~ | Waardenburg, Gelderland, Netherlands | Closed | Nov 21 |
 | IMC Trading | ~~Deep Learning Research Intern – 2027 – Sydney~~ | Sydney, Australia | Closed | Nov 21 |
 | Lexroom | ~~Legal and Privacy Intern~~ | Milan | Closed | Nov 21 |
 | Stripe | ~~PhD Data Scientist, Intern~~ | New York, Seattle, South San Francisco HQ \+1 more | Closed | Nov 21 |
-| Pebl | ~~ENGINTS1 – DevSecOps Intern~~ | Palo Alto, CA | Closed | Nov 21 |
-| Waymo | ~~2027 Summer Intern, MS/PhD, Machine Learning Engineer~~ | San Francisco, CA | Closed | Nov 21 |
+| Verkada | ~~Security Software Engineering Intern 2027~~ | San Mateo, CA United States | Closed | Nov 20 |
 | Rocket Lab | ~~Security Analyst Intern Summer 2027~~ | Albuquerque, NM | Closed | Nov 20 |
 
 Built from the public list at https://infosecjobs.io/lists/internships.json.
