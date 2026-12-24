@@ -1,5 +1,14 @@
 [
  {
+  "id": "software-engineer-intern-warsaw-security-at-snowflake-8e7ce2",
+  "company": "Snowflake",
+  "title": "Software Engineer Intern – Warsaw Security",
+  "location": "PL-Warsaw-Lixa C",
+  "url": "https://infosecjobs.io/jobs/software-engineer-intern-warsaw-security-at-snowflake-8e7ce2",
+  "posted": "2026-12-24",
+  "closed": null
+ },
+ {
   "id": "security-risk-management-intern-summer-2027-at-robinhood-c19559",
   "company": "Robinhood",
   "title": "Security Risk Management Intern (Summer 2027)",
@@ -81,15 +90,6 @@
   "closed": null
  },
  {
-  "id": "ai-engineering-intern-at-clera-36b95e",
-  "company": "Clera",
-  "title": "AI Engineering Intern",
-  "location": "Munich",
-  "url": "https://infosecjobs.io/jobs/ai-engineering-intern-at-clera-36b95e",
-  "posted": "2026-12-17",
-  "closed": null
- },
- {
   "id": "security-engineer-final-year-intern-at-maki-d746c7",
   "company": "Maki",
   "title": "Security Engineer – Final year Intern",
@@ -117,11 +117,11 @@
   "closed": null
  },
  {
-  "id": "ai-research-engineering-intern-1-at-netradyne-b00009",
+  "id": "ai-research-engineering-intern-at-netradyne-b00009",
   "company": "Netradyne",
-  "title": "AI Research & Engineering Intern-1",
+  "title": "AI Research & Engineering Intern",
   "location": "San Diego, CA",
-  "url": "https://infosecjobs.io/jobs/ai-research-engineering-intern-1-at-netradyne-b00009",
+  "url": "https://infosecjobs.io/jobs/ai-research-engineering-intern-at-netradyne-b00009",
   "posted": "2026-12-16",
   "closed": null
  },
@@ -635,15 +635,6 @@
   "title": "2027 Internship – Security Engineer",
   "location": "London, Paris",
   "url": "https://infosecjobs.io/jobs/2027-internship-security-engineer-at-qube-research-technologies-fb6fba",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
-  "id": "2027-internship-security-engineer-at-qube-research-technologies-a88587",
-  "company": "Qube Research & Technologies",
-  "title": "2027 – Internship, Security Engineer",
-  "location": "Hong Kong",
-  "url": "https://infosecjobs.io/jobs/2027-internship-security-engineer-at-qube-research-technologies-a88587",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -1323,13 +1314,22 @@
   "closed": null
  },
  {
-  "id": "soc-ai-cybersecurity-intern-at-saic-24cabf",
-  "company": "SAIC",
-  "title": "SOC AI Cybersecurity Intern",
-  "location": "United States",
-  "url": "https://infosecjobs.io/jobs/soc-ai-cybersecurity-intern-at-saic-24cabf",
-  "posted": "2026-12-11",
-  "closed": "2026-12-19"
+  "id": "ai-engineering-intern-at-clera-36b95e",
+  "company": "Clera",
+  "title": "AI Engineering Intern",
+  "location": "Munich",
+  "url": "https://infosecjobs.io/jobs/ai-engineering-intern-at-clera-36b95e",
+  "posted": "2026-12-17",
+  "closed": "2026-12-24"
+ },
+ {
+  "id": "ai-research-engineering-intern-1-at-netradyne-b00009",
+  "company": "Netradyne",
+  "title": "AI Research & Engineering Intern-1",
+  "location": "San Diego, CA",
+  "url": "https://infosecjobs.io/jobs/ai-research-engineering-intern-1-at-netradyne-b00009",
+  "posted": "2026-12-16",
+  "closed": "2026-12-24"
  },
  {
   "id": "2027-summer-intern-bs-ms-machine-learning-engineer-at-waymo-0a2ffe",
@@ -1366,6 +1366,15 @@
   "url": "https://infosecjobs.io/jobs/governance-intern-business-manager-at-bybit-a1d051",
   "posted": "2026-11-26",
   "closed": "2026-12-23"
+ },
+ {
+  "id": "2027-internship-security-engineer-at-qube-research-technologies-a88587",
+  "company": "Qube Research & Technologies",
+  "title": "2027 – Internship, Security Engineer",
+  "location": "Hong Kong",
+  "url": "https://infosecjobs.io/jobs/2027-internship-security-engineer-at-qube-research-technologies-a88587",
+  "posted": "2026-11-21",
+  "closed": "2026-12-24"
  },
  {
   "id": "devsecops-engineer-final-year-internship-stage-pfe-at-escape-d14068",
