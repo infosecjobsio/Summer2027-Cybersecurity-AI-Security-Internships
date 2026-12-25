@@ -4,10 +4,11 @@ Cybersecurity and AI security internships and co-ops for summer 2027, updated ev
 
 Looking for full-time jobs out of school? See [New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/infosecjobsio/New-Grad-2027-Cybersecurity-AI-Security).
 
-Last updated Dec 24, 2026.
+Last updated Dec 25, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
+| Clera | AI Engineering Intern | Munich | [Apply](https://infosecjobs.io/j/954460/gh) | Dec 25 |
 | Snowflake | Software Engineer Intern – Warsaw Security | PL-Warsaw-Lixa C | [Apply](https://infosecjobs.io/j/8e7ce2/gh) | Dec 24 |
 | Robinhood | Security Risk Management Intern \(Summer 2027\) | Menlo Park, CA | [Apply](https://infosecjobs.io/j/c19559/gh) | Dec 22 |
 | Motional | 2027 Research Engineering Intern – PhD – Infrastructure \(ML Evaluation\) | Boston, MA \+1 more | [Apply](https://infosecjobs.io/j/46a241/gh) | Dec 21 |
