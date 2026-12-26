@@ -585,15 +585,6 @@
   "closed": null
  },
  {
-  "id": "research-intern-ai-security-at-exponential-d1ebca",
-  "company": "Exponential",
-  "title": "Research Intern – AI Security",
-  "location": "Tübingen +2 more",
-  "url": "https://infosecjobs.io/jobs/research-intern-ai-security-at-exponential-d1ebca",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
   "id": "security-intern-at-trace3-5c8014",
   "company": "Trace3",
   "title": "Security Intern",
@@ -662,15 +653,6 @@
   "title": "IT and Security Intern – Summer 2027",
   "location": "Boston, MA",
   "url": "https://infosecjobs.io/jobs/it-and-security-intern-summer-2027-at-lightmatter-77bc6b",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
-  "id": "co-op-software-applied-ai-platform-engineer-at-lila-sciences-338a78",
-  "company": "Lila Sciences",
-  "title": "Co-op, Software, Applied AI Platform Engineer",
-  "location": "San Francisco, CA USA",
-  "url": "https://infosecjobs.io/jobs/co-op-software-applied-ai-platform-engineer-at-lila-sciences-338a78",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -797,15 +779,6 @@
   "title": "Summernaut Program – AI & Management Consulting (Value Engineering) Summer Intern",
   "location": "Raleigh, US, NC",
   "url": "https://infosecjobs.io/jobs/summernaut-program-ai-management-consulting-value-engineering-summer-i-at-celonis-6ae7da",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
-  "id": "2028-bachelor-s-master-s-graduates-cyber-and-forensic-technology-consu-at-charles-river-associates-cd8379",
-  "company": "Charles River Associates",
-  "title": "(2028 Bachelor's/Master's graduates) Cyber and Forensic Technology Consulting Analyst/Associate Intern (Summer 2027)",
-  "location": "Boston, MA +3 more",
-  "url": "https://infosecjobs.io/jobs/2028-bachelor-s-master-s-graduates-cyber-and-forensic-technology-consu-at-charles-river-associates-cd8379",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -1341,15 +1314,6 @@
   "closed": "2026-12-24"
  },
  {
-  "id": "2027-summer-intern-bs-ms-machine-learning-engineer-at-waymo-0a2ffe",
-  "company": "Waymo",
-  "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
-  "location": "Mountain View, CA",
-  "url": "https://infosecjobs.io/jobs/2027-summer-intern-bs-ms-machine-learning-engineer-at-waymo-0a2ffe",
-  "posted": "2026-12-08",
-  "closed": "2026-12-21"
- },
- {
   "id": "2027-summer-intern-ms-phd-waymo-planner-technology-machine-learning-en-at-waymo-a689c5",
   "company": "Waymo",
   "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology – Machine Learning Engineer",
@@ -1375,6 +1339,33 @@
   "url": "https://infosecjobs.io/jobs/governance-intern-business-manager-at-bybit-a1d051",
   "posted": "2026-11-26",
   "closed": "2026-12-23"
+ },
+ {
+  "id": "research-intern-ai-security-at-exponential-d1ebca",
+  "company": "Exponential",
+  "title": "Research Intern – AI Security",
+  "location": "Tübingen +2 more",
+  "url": "https://infosecjobs.io/jobs/research-intern-ai-security-at-exponential-d1ebca",
+  "posted": "2026-11-21",
+  "closed": "2026-12-26"
+ },
+ {
+  "id": "co-op-software-applied-ai-platform-engineer-at-lila-sciences-338a78",
+  "company": "Lila Sciences",
+  "title": "Co-op, Software, Applied AI Platform Engineer",
+  "location": "San Francisco, CA USA",
+  "url": "https://infosecjobs.io/jobs/co-op-software-applied-ai-platform-engineer-at-lila-sciences-338a78",
+  "posted": "2026-11-21",
+  "closed": "2026-12-26"
+ },
+ {
+  "id": "2028-bachelor-s-master-s-graduates-cyber-and-forensic-technology-consu-at-charles-river-associates-cd8379",
+  "company": "Charles River Associates",
+  "title": "(2028 Bachelor's/Master's graduates) Cyber and Forensic Technology Consulting Analyst/Associate Intern (Summer 2027)",
+  "location": "Boston, MA +3 more",
+  "url": "https://infosecjobs.io/jobs/2028-bachelor-s-master-s-graduates-cyber-and-forensic-technology-consu-at-charles-river-associates-cd8379",
+  "posted": "2026-11-21",
+  "closed": "2026-12-26"
  },
  {
   "id": "2027-internship-security-engineer-at-qube-research-technologies-a88587",
@@ -1429,24 +1420,6 @@
   "url": "https://infosecjobs.io/jobs/deep-learning-research-intern-2027-sydney-at-imc-trading-3eceea",
   "posted": "2026-11-21",
   "closed": "2026-12-22"
- },
- {
-  "id": "legal-and-privacy-intern-at-lexroom-0a7184",
-  "company": "Lexroom",
-  "title": "Legal and Privacy Intern",
-  "location": "Milan",
-  "url": "https://infosecjobs.io/jobs/legal-and-privacy-intern-at-lexroom-0a7184",
-  "posted": "2026-11-21",
-  "closed": "2026-12-21"
- },
- {
-  "id": "phd-data-scientist-intern-at-stripe-4acc33",
-  "company": "Stripe",
-  "title": "PhD Data Scientist, Intern",
-  "location": "New York, Seattle, South San Francisco HQ +1 more",
-  "url": "https://infosecjobs.io/jobs/phd-data-scientist-intern-at-stripe-4acc33",
-  "posted": "2026-11-21",
-  "closed": "2026-12-21"
  },
  {
   "id": "security-software-engineering-intern-2027-at-verkada-5c49e8",
