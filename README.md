@@ -4,10 +4,26 @@ Cybersecurity and AI security internships and co-ops for summer 2027, updated ev
 
 Looking for full-time jobs out of school? See [New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/infosecjobsio/New-Grad-2027-Cybersecurity-AI-Security).
 
-Last updated Dec 26, 2026.
+Last updated Dec 27, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
+| CLEAR | Brand Protection \& Security Intelligence Intern | New York, NY | [Apply](https://infosecjobs.io/j/21168c/gh) | Dec 27 |
+| GM Financial | Intern- IAM QA | Arlington, TX | [Apply](https://infosecjobs.io/j/88bb89/gh) | Dec 27 |
+| GM Financial | Intern – Cybersecurity | Arlington, TX | [Apply](https://infosecjobs.io/j/717f21/gh) | Dec 27 |
+| Nightwing | Software Developer Intern/Coop | AL600\: 600 Boulevard South, Huntsville, AL | [Apply](https://infosecjobs.io/j/af04b5/gh) | Dec 27 |
+| The Clearing House | Intern – Infrastructure, Windows \& Unix Security Vulnerability Management | North Carolina – Winston-Salem Office | [Apply](https://infosecjobs.io/j/def31a/gh) | Dec 27 |
+| The Clearing House | Intern, Identity and Access Management | New York – Lower Manhattan | [Apply](https://infosecjobs.io/j/8bb314/gh) | Dec 27 |
+| State of Wisconsin Investment Board | Information Security Intern | Madison Wisconsin | [Apply](https://infosecjobs.io/j/c42c97/gh) | Dec 27 |
+| Oceaneering | IT/OT CyberSecurity Intern | Houston, TX | [Apply](https://infosecjobs.io/j/9f358b/gh) | Dec 27 |
+| Oceaneering | IT Security Architecture Intern | Houston, TX | [Apply](https://infosecjobs.io/j/486204/gh) | Dec 27 |
+| Oceaneering | CyberSecurity SOC Intern | Houston, TX | [Apply](https://infosecjobs.io/j/85987f/gh) | Dec 27 |
+| Honeywell Aerospace | Cyber Security Intern – Summer 2027 | United States | [Apply](https://infosecjobs.io/j/28e38a/gh) | Dec 27 |
+| Manitowoc | Summer 2027 Intern – Cybersecurity | Shady Grove, PA | [Apply](https://infosecjobs.io/j/40c73a/gh) | Dec 27 |
+| ProArch | Cybersecurity Intern – Security Consulting | Atlanta, GA | [Apply](https://infosecjobs.io/j/87aec7/gh) | Dec 27 |
+| Nintendo | Intern – Software Engineer, Platform Security \(NTD\) | Redmond, WA | [Apply](https://infosecjobs.io/j/0c1829/gh) | Dec 26 |
+| Moloco | Machine Learning Engineer Intern \(2027 Summer U.S.\) | Menlo Park, CA \+1 more | [Apply](https://infosecjobs.io/j/04961f/gh) | Dec 26 |
+| AfterQuery | AI/ML Research Intern | San Francisco | [Apply](https://infosecjobs.io/j/1283d2/gh) | Dec 26 |
 | Clera | AI Engineering Intern | Munich | [Apply](https://infosecjobs.io/j/954460/gh) | Dec 25 |
 | Snowflake | Software Engineer Intern – Warsaw Security | PL-Warsaw-Lixa C | [Apply](https://infosecjobs.io/j/8e7ce2/gh) | Dec 24 |
 | Robinhood | Security Risk Management Intern \(Summer 2027\) | Menlo Park, CA | [Apply](https://infosecjobs.io/j/c19559/gh) | Dec 22 |
@@ -155,7 +171,6 @@ Last updated Dec 26, 2026.
 | Clera | ~~AI Engineering Intern~~ | Munich | Closed | Dec 17 |
 | Netradyne | ~~AI Research \& Engineering Intern-1~~ | San Diego, CA | Closed | Dec 16 |
 | Waymo | ~~2027 Summer Intern, MS/PhD, Waymo Planner Technology – Machine Learning Engineer~~ | Mountain View, CA | Closed | Dec 7 |
-| ENSCO | ~~Information Security Intern~~ | Melbourne, FL | Closed | Dec 2 |
 | Bybit | ~~Governance Intern / Business Manager~~ | Remote \(Europe\) | Closed | Nov 26 |
 | Exponential | ~~Research Intern – AI Security~~ | Tübingen \+2 more | Closed | Nov 21 |
 | Lila Sciences | ~~Co-op, Software, Applied AI Platform Engineer~~ | San Francisco, CA USA | Closed | Nov 21 |
@@ -164,9 +179,6 @@ Last updated Dec 26, 2026.
 | Escape | ~~DevSecOps Engineer – Final year Internship – Stage PFE~~ | Paris Office | Closed | Nov 21 |
 | Lila Sciences | ~~Co-Op, IT/OT Security Analyst~~ | Cambridge, MA USA | Closed | Nov 21 |
 | Barnes | ~~2027 BT RISE Internship – Information Security~~ | Indianapolis | Closed | Nov 21 |
-| TRAXION | ~~Cybersecurity \(IAM\) Assessment Internship~~ | Waardenburg, Gelderland, Netherlands | Closed | Nov 21 |
-| IMC Trading | ~~Deep Learning Research Intern – 2027 – Sydney~~ | Sydney, Australia | Closed | Nov 21 |
 | Verkada | ~~Security Software Engineering Intern 2027~~ | San Mateo, CA United States | Closed | Nov 20 |
-| Rocket Lab | ~~Security Analyst Intern Summer 2027~~ | Albuquerque, NM | Closed | Nov 20 |
 
 Built from the public list at https://infosecjobs.io/lists/internships.json.
