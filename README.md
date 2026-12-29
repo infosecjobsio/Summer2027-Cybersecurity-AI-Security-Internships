@@ -8,6 +8,9 @@ Last updated Dec 29, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
+| OPSWAT | Information Security Awareness Intern | Ho Chi Minh City, Ho Chi Minh City, Vietnam | [Apply](https://infosecjobs.io/j/10656e/gh) | Dec 29 |
+| OPSWAT | Security Operations Intern | Ho Chi Minh City, Ho Chi Minh City, Vietnam | [Apply](https://infosecjobs.io/j/10a297/gh) | Dec 29 |
+| OPSWAT | Cloud Security Engineering Intern | Ho Chi Minh City, Ho Chi Minh, Vietnam | [Apply](https://infosecjobs.io/j/6fc6aa/gh) | Dec 29 |
 | CLEAR | Brand Protection \& Security Intelligence Intern | New York, NY | [Apply](https://infosecjobs.io/j/21168c/gh) | Dec 27 |
 | GM Financial | Intern- IAM QA | Arlington, TX | [Apply](https://infosecjobs.io/j/88bb89/gh) | Dec 27 |
 | GM Financial | Intern – Cybersecurity | Arlington, TX | [Apply](https://infosecjobs.io/j/717f21/gh) | Dec 27 |
@@ -38,7 +41,6 @@ Last updated Dec 29, 2026.
 | The New York Times | Cybersecurity Intern | New York, NY | [Apply](https://infosecjobs.io/j/55de7d/gh) | Dec 17 |
 | TerraPower | AI Developer Intern | Bellevue, WA | [Apply](https://infosecjobs.io/j/6d502b/gh) | Dec 16 |
 | Netradyne | AI Research \& Engineering Intern | San Diego, CA | [Apply](https://infosecjobs.io/j/b00009/gh) | Dec 16 |
-| Allegiant Air | Intern, Safety and Security – Summer 2027 | Las Vegas, NV | [Apply](https://infosecjobs.io/j/0d2505/gh) | Dec 16 |
 | Instacart | Machine Learning Engineer, PhD Intern | Remote \(United States\) | [Apply](https://infosecjobs.io/j/88f4ca/gh) | Dec 15 |
 | Atoms | AI Research Intern \(PhD\) | San Francisco, CA | [Apply](https://infosecjobs.io/j/c8b370/gh) | Dec 11 |
 | Blue Sky Innovators | DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible | Reston, VA | [Apply](https://infosecjobs.io/j/d2170c/gh) | Dec 11 |
@@ -94,7 +96,6 @@ Last updated Dec 29, 2026.
 | Red Ventures | 2027 Launch Program\: Data Science Intern | Charlotte, NC | [Apply](https://infosecjobs.io/j/2ba3a2/gh) | Nov 21 |
 | Red Ventures | 2027 Launch Program\: Data Science Intern – RVPR | San Juan, PR | [Apply](https://infosecjobs.io/j/6fdc61/gh) | Nov 21 |
 | Qube Research \& Technologies | 2027 Internship – Security Engineer | London, Paris | [Apply](https://infosecjobs.io/j/fb6fba/gh) | Nov 21 |
-| Metrea | Engineering CoOp | Victor, NY | [Apply](https://infosecjobs.io/j/752ba0/gh) | Nov 21 |
 | Lightmatter | IT and Security Intern – Summer 2027 | Boston, MA | [Apply](https://infosecjobs.io/j/77bc6b/gh) | Nov 21 |
 | Langan Engineering \& Environmental Services | Intern/Co-op – Cyber Security \(Spring \& Summer 2027\) | Parsippany, NJ | [Apply](https://infosecjobs.io/j/b98308/gh) | Nov 21 |
 | iCapital | Enterprise Initiatives and Governance – Summer 2027 Intern | New York, NY | [Apply](https://infosecjobs.io/j/9ce079/gh) | Nov 21 |
@@ -167,6 +168,8 @@ Last updated Dec 29, 2026.
 | Coinbase | Internal Audit Intern | Hybrid – New York, NY | [Apply](https://infosecjobs.io/j/9c1ba8/gh) | Nov 20 |
 | Figma | PhD Intern, Security Engineer \(2027\) | San Francisco, CA \+1 more | [Apply](https://infosecjobs.io/j/304f39/gh) | Nov 20 |
 | Honeywell Aerospace | ~~Cyber Security Intern – Summer 2027~~ | United States | Closed | Dec 27 |
+| Allegiant Air | ~~Intern, Safety and Security – Summer 2027~~ | Las Vegas, NV | Closed | Dec 16 |
+| Metrea | ~~Engineering CoOp~~ | Victor, NY | Closed | Nov 21 |
 | Exponential | ~~Research Intern – AI Security~~ | Tübingen \+2 more | Closed | Nov 21 |
 | Lila Sciences | ~~Co-op, Software, Applied AI Platform Engineer~~ | San Francisco, CA USA | Closed | Nov 21 |
 | Charles River Associates | ~~\(2028 Bachelor's/Master's graduates\) Cyber and Forensic Technology Consulting Analyst/Associate Intern \(Summer 2027\)~~ | Boston, MA \+3 more | Closed | Nov 21 |

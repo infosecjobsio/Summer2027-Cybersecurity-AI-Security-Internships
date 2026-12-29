@@ -1,5 +1,32 @@
 [
  {
+  "id": "information-security-awareness-intern-at-opswat-10656e",
+  "company": "OPSWAT",
+  "title": "Information Security Awareness Intern",
+  "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+  "url": "https://infosecjobs.io/jobs/information-security-awareness-intern-at-opswat-10656e",
+  "posted": "2026-12-29",
+  "closed": null
+ },
+ {
+  "id": "security-operations-intern-at-opswat-10a297",
+  "company": "OPSWAT",
+  "title": "Security Operations Intern",
+  "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+  "url": "https://infosecjobs.io/jobs/security-operations-intern-at-opswat-10a297",
+  "posted": "2026-12-29",
+  "closed": null
+ },
+ {
+  "id": "cloud-security-engineering-intern-at-opswat-6fc6aa",
+  "company": "OPSWAT",
+  "title": "Cloud Security Engineering Intern",
+  "location": "Ho Chi Minh City, Ho Chi Minh, Vietnam",
+  "url": "https://infosecjobs.io/jobs/cloud-security-engineering-intern-at-opswat-6fc6aa",
+  "posted": "2026-12-29",
+  "closed": null
+ },
+ {
   "id": "brand-protection-security-intelligence-intern-at-clear-21168c",
   "company": "CLEAR",
   "title": "Brand Protection & Security Intelligence Intern",
@@ -266,15 +293,6 @@
   "title": "AI Research & Engineering Intern",
   "location": "San Diego, CA",
   "url": "https://infosecjobs.io/jobs/ai-research-engineering-intern-at-netradyne-b00009",
-  "posted": "2026-12-16",
-  "closed": null
- },
- {
-  "id": "intern-safety-and-security-summer-2027-at-allegiant-air-0d2505",
-  "company": "Allegiant Air",
-  "title": "Intern, Safety and Security – Summer 2027",
-  "location": "Las Vegas, NV",
-  "url": "https://infosecjobs.io/jobs/intern-safety-and-security-summer-2027-at-allegiant-air-0d2505",
   "posted": "2026-12-16",
   "closed": null
  },
@@ -770,15 +788,6 @@
   "title": "2027 Internship – Security Engineer",
   "location": "London, Paris",
   "url": "https://infosecjobs.io/jobs/2027-internship-security-engineer-at-qube-research-technologies-fb6fba",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
-  "id": "engineering-coop-at-metrea-752ba0",
-  "company": "Metrea",
-  "title": "Engineering CoOp",
-  "location": "Victor, NY",
-  "url": "https://infosecjobs.io/jobs/engineering-coop-at-metrea-752ba0",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -1428,6 +1437,24 @@
   "location": "United States",
   "url": "https://infosecjobs.io/jobs/cyber-security-intern-summer-2027-at-honeywell-aerospace-28e38a",
   "posted": "2026-12-27",
+  "closed": "2026-12-29"
+ },
+ {
+  "id": "intern-safety-and-security-summer-2027-at-allegiant-air-0d2505",
+  "company": "Allegiant Air",
+  "title": "Intern, Safety and Security – Summer 2027",
+  "location": "Las Vegas, NV",
+  "url": "https://infosecjobs.io/jobs/intern-safety-and-security-summer-2027-at-allegiant-air-0d2505",
+  "posted": "2026-12-16",
+  "closed": "2026-12-29"
+ },
+ {
+  "id": "engineering-coop-at-metrea-752ba0",
+  "company": "Metrea",
+  "title": "Engineering CoOp",
+  "location": "Victor, NY",
+  "url": "https://infosecjobs.io/jobs/engineering-coop-at-metrea-752ba0",
+  "posted": "2026-11-21",
   "closed": "2026-12-29"
  },
  {
