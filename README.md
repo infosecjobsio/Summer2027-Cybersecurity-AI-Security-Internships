@@ -4,7 +4,7 @@ Cybersecurity and AI security internships and co-ops for summer 2027, updated ev
 
 Looking for full-time jobs out of school? See [New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/infosecjobsio/New-Grad-2027-Cybersecurity-AI-Security).
 
-Last updated Dec 27, 2026.
+Last updated Dec 29, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
@@ -18,9 +18,8 @@ Last updated Dec 27, 2026.
 | Oceaneering | IT/OT CyberSecurity Intern | Houston, TX | [Apply](https://infosecjobs.io/j/9f358b/gh) | Dec 27 |
 | Oceaneering | IT Security Architecture Intern | Houston, TX | [Apply](https://infosecjobs.io/j/486204/gh) | Dec 27 |
 | Oceaneering | CyberSecurity SOC Intern | Houston, TX | [Apply](https://infosecjobs.io/j/85987f/gh) | Dec 27 |
-| Honeywell Aerospace | Cyber Security Intern – Summer 2027 | United States | [Apply](https://infosecjobs.io/j/28e38a/gh) | Dec 27 |
 | Manitowoc | Summer 2027 Intern – Cybersecurity | Shady Grove, PA | [Apply](https://infosecjobs.io/j/40c73a/gh) | Dec 27 |
-| ProArch | Cybersecurity Intern – Security Consulting | Atlanta, GA | [Apply](https://infosecjobs.io/j/87aec7/gh) | Dec 27 |
+| ProArch | Cybersecurity Intern – Security Consulting | Rochester, NY | [Apply](https://infosecjobs.io/j/87aec7/gh) | Dec 27 |
 | Nintendo | Intern – Software Engineer, Platform Security \(NTD\) | Redmond, WA | [Apply](https://infosecjobs.io/j/0c1829/gh) | Dec 26 |
 | Moloco | Machine Learning Engineer Intern \(2027 Summer U.S.\) | Menlo Park, CA \+1 more | [Apply](https://infosecjobs.io/j/04961f/gh) | Dec 26 |
 | AfterQuery | AI/ML Research Intern | San Francisco | [Apply](https://infosecjobs.io/j/1283d2/gh) | Dec 26 |
@@ -165,20 +164,12 @@ Last updated Dec 27, 2026.
 | Tanium | Security Engineering Intern | Durham, NC \(Hybrid\) | [Apply](https://infosecjobs.io/j/d59ad1/gh) | Nov 20 |
 | Sezzle | Fraud Operations Intern \(Estágio em Prevenção a Fraudes\) | Brazil | [Apply](https://infosecjobs.io/j/1463b4/gh) | Nov 20 |
 | Riot Games | Anti-Cheat Engineering Intern \(Masters/PhD\) – Summer 2027 | Los Angeles | [Apply](https://infosecjobs.io/j/45a178/gh) | Nov 20 |
-| Galaxy | 2027 Finance \(Internal Audit\) Intern – NYC | New York | [Apply](https://infosecjobs.io/j/27783b/gh) | Nov 20 |
 | Coinbase | Internal Audit Intern | Hybrid – New York, NY | [Apply](https://infosecjobs.io/j/9c1ba8/gh) | Nov 20 |
 | Figma | PhD Intern, Security Engineer \(2027\) | San Francisco, CA \+1 more | [Apply](https://infosecjobs.io/j/304f39/gh) | Nov 20 |
-| Clera | ~~AI Engineering Intern~~ | Munich | Closed | Dec 17 |
-| Netradyne | ~~AI Research \& Engineering Intern-1~~ | San Diego, CA | Closed | Dec 16 |
-| Waymo | ~~2027 Summer Intern, MS/PhD, Waymo Planner Technology – Machine Learning Engineer~~ | Mountain View, CA | Closed | Dec 7 |
-| Bybit | ~~Governance Intern / Business Manager~~ | Remote \(Europe\) | Closed | Nov 26 |
+| Honeywell Aerospace | ~~Cyber Security Intern – Summer 2027~~ | United States | Closed | Dec 27 |
 | Exponential | ~~Research Intern – AI Security~~ | Tübingen \+2 more | Closed | Nov 21 |
 | Lila Sciences | ~~Co-op, Software, Applied AI Platform Engineer~~ | San Francisco, CA USA | Closed | Nov 21 |
 | Charles River Associates | ~~\(2028 Bachelor's/Master's graduates\) Cyber and Forensic Technology Consulting Analyst/Associate Intern \(Summer 2027\)~~ | Boston, MA \+3 more | Closed | Nov 21 |
-| Qube Research \& Technologies | ~~2027 – Internship, Security Engineer~~ | Hong Kong | Closed | Nov 21 |
-| Escape | ~~DevSecOps Engineer – Final year Internship – Stage PFE~~ | Paris Office | Closed | Nov 21 |
-| Lila Sciences | ~~Co-Op, IT/OT Security Analyst~~ | Cambridge, MA USA | Closed | Nov 21 |
-| Barnes | ~~2027 BT RISE Internship – Information Security~~ | Indianapolis | Closed | Nov 21 |
-| Verkada | ~~Security Software Engineering Intern 2027~~ | San Mateo, CA United States | Closed | Nov 20 |
+| Galaxy | ~~2027 Finance \(Internal Audit\) Intern – NYC~~ | New York | Closed | Nov 20 |
 
 Built from the public list at https://infosecjobs.io/lists/internships.json.
