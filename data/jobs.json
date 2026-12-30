@@ -1,5 +1,23 @@
 [
  {
+  "id": "intern-internal-audit-at-oaknorth-2dda9f",
+  "company": "OakNorth",
+  "title": "Intern – Internal Audit",
+  "location": "Gurugram",
+  "url": "https://infosecjobs.io/jobs/intern-internal-audit-at-oaknorth-2dda9f",
+  "posted": "2026-12-30",
+  "closed": null
+ },
+ {
+  "id": "summer-2027-intern-product-management-enterprise-security-at-salesforce-97fe43",
+  "company": "Salesforce",
+  "title": "Summer 2027 Intern – Product Management, Enterprise Security",
+  "location": "California – San Francisco +2 more",
+  "url": "https://infosecjobs.io/jobs/summer-2027-intern-product-management-enterprise-security-at-salesforce-97fe43",
+  "posted": "2026-12-29",
+  "closed": null
+ },
+ {
   "id": "information-security-awareness-intern-at-opswat-10656e",
   "company": "OPSWAT",
   "title": "Information Security Awareness Intern",
@@ -315,15 +333,6 @@
   "closed": null
  },
  {
-  "id": "devsecops-and-cybersecurity-intern-cci-secret-clearance-eligible-at-blue-sky-innovators-d2170c",
-  "company": "Blue Sky Innovators",
-  "title": "DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible",
-  "location": "Reston, VA",
-  "url": "https://infosecjobs.io/jobs/devsecops-and-cybersecurity-intern-cci-secret-clearance-eligible-at-blue-sky-innovators-d2170c",
-  "posted": "2026-12-11",
-  "closed": null
- },
- {
   "id": "rf-engineering-internship-defence-security-12-months-2027-start-at-cambridge-consultants-62ead0",
   "company": "Cambridge Consultants",
   "title": "RF Engineering Internship – Defence & Security – 12 months (2027 start)",
@@ -363,7 +372,7 @@
   "id": "summer-associate-internship-product-security-engineer-at-navy-federal-credit-union-7492ad",
   "company": "Navy Federal Credit Union",
   "title": "Summer Associate Internship (Product Security Engineer)",
-  "location": "Vienna, VA +1 more",
+  "location": "Vienna, VA",
   "url": "https://infosecjobs.io/jobs/summer-associate-internship-product-security-engineer-at-navy-federal-credit-union-7492ad",
   "posted": "2026-12-09",
   "closed": null
@@ -666,15 +675,6 @@
   "closed": null
  },
  {
-  "id": "intern-ai-solutions-value-engineering-agentic-customer-journey-at-celonis-400911",
-  "company": "Celonis",
-  "title": "Intern AI Solutions & Value Engineering (Agentic Customer Journey)",
-  "location": "Madrid, Spain",
-  "url": "https://infosecjobs.io/jobs/intern-ai-solutions-value-engineering-agentic-customer-journey-at-celonis-400911",
-  "posted": "2026-11-29",
-  "closed": null
- },
- {
   "id": "security-engineer-intern-at-coinbase-7e7152",
   "company": "Coinbase",
   "title": "Security Engineer Intern",
@@ -716,6 +716,15 @@
   "title": "Cybersecurity Intern (Summer 2027)",
   "location": "State College, PA",
   "url": "https://infosecjobs.io/jobs/cybersecurity-intern-summer-2027-at-minitab-ee4208",
+  "posted": "2026-11-21",
+  "closed": null
+ },
+ {
+  "id": "msc-phd-ai-research-intern-llms-causal-inference-decision-making-at-prosus-29e866",
+  "company": "Prosus",
+  "title": "(MSc/PhD) AI Research Intern, LLMs, Causal Inference & Decision Making",
+  "location": "Amsterdam",
+  "url": "https://infosecjobs.io/jobs/msc-phd-ai-research-intern-llms-causal-inference-decision-making-at-prosus-29e866",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -909,15 +918,6 @@
   "closed": null
  },
  {
-  "id": "security-engineer-intern-summer-2027-at-dv-trading-60bdbd",
-  "company": "DV Trading",
-  "title": "Security Engineer Intern – Summer 2027",
-  "location": "London",
-  "url": "https://infosecjobs.io/jobs/security-engineer-intern-summer-2027-at-dv-trading-60bdbd",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
   "id": "summernaut-program-ai-management-consulting-value-engineering-summer-i-at-celonis-6ae7da",
   "company": "Celonis",
   "title": "Summernaut Program – AI & Management Consulting (Value Engineering) Summer Intern",
@@ -986,15 +986,6 @@
   "title": "Cybersecurity & IT Operations Intern (Summer)",
   "location": "North Kingstown, RI",
   "url": "https://infosecjobs.io/jobs/cybersecurity-it-operations-intern-summer-at-regent-ef9425",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
-  "id": "devsecops-intern-at-pebl-849322",
-  "company": "Pebl",
-  "title": "DevSecOps Intern",
-  "location": "Palo Alto, CA",
-  "url": "https://infosecjobs.io/jobs/devsecops-intern-at-pebl-849322",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -1447,6 +1438,42 @@
   "url": "https://infosecjobs.io/jobs/intern-safety-and-security-summer-2027-at-allegiant-air-0d2505",
   "posted": "2026-12-16",
   "closed": "2026-12-29"
+ },
+ {
+  "id": "devsecops-and-cybersecurity-intern-cci-secret-clearance-eligible-at-blue-sky-innovators-d2170c",
+  "company": "Blue Sky Innovators",
+  "title": "DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible",
+  "location": "Reston, VA",
+  "url": "https://infosecjobs.io/jobs/devsecops-and-cybersecurity-intern-cci-secret-clearance-eligible-at-blue-sky-innovators-d2170c",
+  "posted": "2026-12-11",
+  "closed": "2026-12-30"
+ },
+ {
+  "id": "intern-ai-solutions-value-engineering-agentic-customer-journey-at-celonis-400911",
+  "company": "Celonis",
+  "title": "Intern AI Solutions & Value Engineering (Agentic Customer Journey)",
+  "location": "Madrid, Spain",
+  "url": "https://infosecjobs.io/jobs/intern-ai-solutions-value-engineering-agentic-customer-journey-at-celonis-400911",
+  "posted": "2026-11-29",
+  "closed": "2026-12-30"
+ },
+ {
+  "id": "security-engineer-intern-summer-2027-at-dv-trading-60bdbd",
+  "company": "DV Trading",
+  "title": "Security Engineer Intern – Summer 2027",
+  "location": "London",
+  "url": "https://infosecjobs.io/jobs/security-engineer-intern-summer-2027-at-dv-trading-60bdbd",
+  "posted": "2026-11-21",
+  "closed": "2026-12-30"
+ },
+ {
+  "id": "devsecops-intern-at-pebl-849322",
+  "company": "Pebl",
+  "title": "DevSecOps Intern",
+  "location": "Palo Alto, CA",
+  "url": "https://infosecjobs.io/jobs/devsecops-intern-at-pebl-849322",
+  "posted": "2026-11-21",
+  "closed": "2026-12-30"
  },
  {
   "id": "engineering-coop-at-metrea-752ba0",
