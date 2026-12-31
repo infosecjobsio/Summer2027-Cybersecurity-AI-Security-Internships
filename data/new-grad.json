@@ -1,14 +1,5 @@
 [
  {
-  "id": "it-cybersecurity-specialist-recent-grad-at-federal-energy-regulatory-commission-90029b",
-  "company": "Federal Energy Regulatory Commission",
-  "title": "IT Cybersecurity Specialist (Recent Grad)",
-  "location": "District of Columbia, DC",
-  "url": "https://infosecjobs.io/jobs/it-cybersecurity-specialist-recent-grad-at-federal-energy-regulatory-commission-90029b",
-  "posted": "2026-12-17",
-  "closed": null
- },
- {
   "id": "2027-security-software-engineer-early-career-at-roblox-d0934c",
   "company": "Roblox",
   "title": "[2027] Security Software Engineer, Early Career",
@@ -43,6 +34,15 @@
   "url": "https://infosecjobs.io/jobs/security-engineer-new-grad-at-stripe-d67635",
   "posted": "2026-11-20",
   "closed": null
+ },
+ {
+  "id": "it-cybersecurity-specialist-recent-grad-at-federal-energy-regulatory-commission-90029b",
+  "company": "Federal Energy Regulatory Commission",
+  "title": "IT Cybersecurity Specialist (Recent Grad)",
+  "location": "District of Columbia, DC",
+  "url": "https://infosecjobs.io/jobs/it-cybersecurity-specialist-recent-grad-at-federal-energy-regulatory-commission-90029b",
+  "posted": "2026-12-17",
+  "closed": "2026-12-31"
  },
  {
   "id": "cybersecurity-software-engineer-new-grad-2027-at-applied-intuition-e6fafb",

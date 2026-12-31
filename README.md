@@ -29,7 +29,7 @@ Last updated Dec 31, 2026. Jump to [internships](#internships) or [new grad jobs
 | Oceaneering | IT Security Architecture Intern | Houston, TX | [Apply](https://infosecjobs.io/j/486204/gh) | Dec 27 |
 | Oceaneering | CyberSecurity SOC Intern | Houston, TX | [Apply](https://infosecjobs.io/j/85987f/gh) | Dec 27 |
 | Manitowoc | Summer 2027 Intern – Cybersecurity | Shady Grove, PA | [Apply](https://infosecjobs.io/j/40c73a/gh) | Dec 27 |
-| ProArch | Cybersecurity Intern – Security Consulting | Rochester, NY | [Apply](https://infosecjobs.io/j/87aec7/gh) | Dec 27 |
+| ProArch | Cybersecurity Intern – Security Consulting | Atlanta, GA | [Apply](https://infosecjobs.io/j/87aec7/gh) | Dec 27 |
 | Nintendo | Intern – Software Engineer, Platform Security \(NTD\) | Redmond, WA | [Apply](https://infosecjobs.io/j/0c1829/gh) | Dec 26 |
 | Snowflake | Software Engineer Intern – Warsaw Security | PL-Warsaw-Lixa C | [Apply](https://infosecjobs.io/j/8e7ce2/gh) | Dec 24 |
 | Robinhood | Security Risk Management Intern \(Summer 2027\) | Menlo Park, CA | [Apply](https://infosecjobs.io/j/c19559/gh) | Dec 22 |
@@ -40,14 +40,9 @@ Last updated Dec 31, 2026. Jump to [internships](#internships) or [new grad jobs
 | GoFundMe | Infrastructure Security Intern \(2027\) | San Francisco, CA | [Apply](https://infosecjobs.io/j/70f25d/gh) | Dec 18 |
 | Maki | Security Engineer – Final year Intern | Paris | [Apply](https://infosecjobs.io/j/d746c7/gh) | Dec 17 |
 | The New York Times | Cybersecurity Intern | New York, NY | [Apply](https://infosecjobs.io/j/55de7d/gh) | Dec 17 |
-| Navy Federal Credit Union | Summer Associate Internship \(Product Security Engineer\) | Vienna, VA | [Apply](https://infosecjobs.io/j/7492ad/gh) | Dec 9 |
-| Navy Federal Credit Union | Summer Associate Internship \(Security Automation\) | Vienna, VA | [Apply](https://infosecjobs.io/j/7e1750/gh) | Dec 9 |
 | Navy Federal Credit Union | Summer Associate Internship \(Identity \& Access Management\) | Vienna, VA \+1 more | [Apply](https://infosecjobs.io/j/855580/gh) | Dec 9 |
 | Navy Federal Credit Union | Summer Associate Internship \(Technical Risk Analyst – Security\) | Vienna, VA \+2 more | [Apply](https://infosecjobs.io/j/2c19ad/gh) | Dec 9 |
 | Navy Federal Credit Union | Summer Associate Internship \(Technical Risk Analyst – Security Regulatory Compliance\) | Vienna, VA \+2 more | [Apply](https://infosecjobs.io/j/d32c37/gh) | Dec 9 |
-| Navy Federal Credit Union | Summer Associate Internship \(Information Security Analyst\) | Vienna, VA | [Apply](https://infosecjobs.io/j/6e8d09/gh) | Dec 9 |
-| Navy Federal Credit Union | Summer Associate Internship \(Security Workflow Engineer\) | Vienna, VA | [Apply](https://infosecjobs.io/j/ab2cb9/gh) | Dec 9 |
-| Navy Federal Credit Union | Summer Associate Internship \(Product Security Engineer\) | Vienna, VA | [Apply](https://infosecjobs.io/j/7619d6/gh) | Dec 9 |
 | Navy Federal Credit Union | Summer Associate Internship \(Security Standards Governance\) | Vienna, VA | [Apply](https://infosecjobs.io/j/a233f3/gh) | Dec 9 |
 | Caesars Entertainment | SOC Cybersecurity Intern \(Las Vegas\) | Las Vegas, NV | [Apply](https://infosecjobs.io/j/2ab3e6/gh) | Dec 9 |
 | Heartflow | Information Security Analyst Intern \(Summer 2027\) | San Francisco, CA | [Apply](https://infosecjobs.io/j/433e5a/gh) | Dec 8 |
@@ -84,6 +79,11 @@ Last updated Dec 31, 2026. Jump to [internships](#internships) or [new grad jobs
 | Figma | PhD Intern, Security Engineer \(2027\) | San Francisco, CA \+1 more | [Apply](https://infosecjobs.io/j/304f39/gh) | Nov 20 |
 | Honeywell Aerospace | ~~Cyber Security Intern – Summer 2027~~ | United States | Closed | Dec 27 |
 | Blue Sky Innovators | ~~DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible~~ | Reston, VA | Closed | Dec 11 |
+| Navy Federal Credit Union | ~~Summer Associate Internship \(Product Security Engineer\)~~ | Vienna, VA | Closed | Dec 9 |
+| Navy Federal Credit Union | ~~Summer Associate Internship \(Security Automation\)~~ | Vienna, VA | Closed | Dec 9 |
+| Navy Federal Credit Union | ~~Summer Associate Internship \(Information Security Analyst\)~~ | Vienna, VA | Closed | Dec 9 |
+| Navy Federal Credit Union | ~~Summer Associate Internship \(Security Workflow Engineer\)~~ | Vienna, VA | Closed | Dec 9 |
+| Navy Federal Credit Union | ~~Summer Associate Internship \(Product Security Engineer\)~~ | Vienna, VA | Closed | Dec 9 |
 | DV Trading | ~~Security Engineer Intern – Summer 2027~~ | London | Closed | Nov 21 |
 
 ## New grad jobs
@@ -92,11 +92,11 @@ Full-time security jobs open to recent graduates and early career hires.
 
 | Company | Job | Location | Apply | Added |
 | --- | --- | --- | --- | --- |
-| Federal Energy Regulatory Commission | IT Cybersecurity Specialist \(Recent Grad\) | District of Columbia, DC | [Apply](https://infosecjobs.io/j/90029b/gh) | Dec 17 |
 | Roblox | \[2027\] Security Software Engineer, Early Career | San Mateo, CA | [Apply](https://infosecjobs.io/j/d0934c/gh) | Dec 16 |
 | Omnea | Security Associate | London | [Apply](https://infosecjobs.io/j/2ea73d/gh) | Nov 21 |
 | SpaceX | New Graduate Engineer, Security Software \(Starshield\) | Washington, DC \+1 more | [Apply](https://infosecjobs.io/j/c1fece/gh) | Nov 20 |
 | Stripe | Security Engineer, New Grad | Dublin | [Apply](https://infosecjobs.io/j/d67635/gh) | Nov 20 |
+| Federal Energy Regulatory Commission | ~~IT Cybersecurity Specialist \(Recent Grad\)~~ | District of Columbia, DC | Closed | Dec 17 |
 | Applied Intuition | ~~Cybersecurity Software Engineer – New Grad \(2027\)~~ | Sunnyvale | Closed | Nov 21 |
 
 ## Get ready for the interview
