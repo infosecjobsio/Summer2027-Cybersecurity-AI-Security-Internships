@@ -1,5 +1,5 @@
-// Rebuilds README.md from infosecjobs.io's public list (https://infosecjobs.io/lists/<LIST>.json) once a day.
-// No dependencies. State lives in data/jobs.json so a job that leaves the list is kept a few days, struck through
+// Rebuilds README.md from two public lists (https://infosecjobs.io/lists/internships.json and new-grad.json) once a day.
+// No dependencies. State lives in data/ so a job that leaves the list is kept a few days, struck through
 // and marked Closed, instead of vanishing. A failed or empty fetch changes nothing.
 import { readFile, writeFile, rename } from 'node:fs/promises';
 
@@ -12,22 +12,15 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/;
 // Another season named in the title, with no summer: left off a summer list ("Spring 2027 Co-op").
 const OTHER_SEASON = /\b(?:spring|fall|autumn|winter)\b/i;
 const SUMMER = /\bsummer\b/i;
+// Only titles about security work. The site's list also carries general AI, data and audit jobs.
+const SECURITY = /cyber|secur|\bsoc\b|\biam\b|identity (?:&|and) access|vulnerab|threat|privacy|red team|pen(?:etration)? ?test|forensic|\bgrc\b|malware|anti-cheat|incident response/i;
+// "Defence & Security" as a business unit, not the job.
+const NOT_SECURITY = /\brf engineer|defen[cs]e (?:&|and) security|\bsafety and security\b|security guard|security officer/i;
+export const onTopic = title => SECURITY.test(title) && !NOT_SECURITY.test(title);
 
 export const LISTS = Object.freeze({
-  internships: {
-    title: 'Summer 2027 Cybersecurity and AI Security Internships',
-    intro:
-      'Cybersecurity and AI security internships and co-ops for summer 2027, updated every day from [infosecjobs.io](https://infosecjobs.io/internships). Each link opens the job on infosecjobs.io with the employer’s own apply link. Newest first. A job that closes stays here struck through for a few days.',
-    keep: j => !(OTHER_SEASON.test(j.title) && !SUMMER.test(j.title)),
-    sibling: '[New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/infosecjobsio/New-Grad-2027-Cybersecurity-AI-Security)',
-  },
-  'new-grad': {
-    title: 'New Grad 2027 Cybersecurity and AI Security Jobs',
-    intro:
-      'Cybersecurity and AI security jobs open to new grads and early career hires, updated every day from [infosecjobs.io](https://infosecjobs.io/entry-level/new-grad). Each link opens the job on infosecjobs.io with the employer’s own apply link. Newest first. A job that closes stays here struck through for a few days.',
-    keep: () => true,
-    sibling: '[Summer 2027 Cybersecurity and AI Security Internships](https://github.com/infosecjobsio/Summer2027-Cybersecurity-AI-Security-Internships)',
-  },
+  internships: { keep: j => onTopic(j.title) && !(OTHER_SEASON.test(j.title) && !SUMMER.test(j.title)) },
+  'new-grad': { keep: j => onTopic(j.title) },
 });
 
 /** Text safe inside a Markdown table cell: no markup, links, HTML or pipes survive. */
@@ -77,50 +70,84 @@ export function applyLink(r) {
   return code ? `${BASE}/j/${code}/gh` : r.url;
 }
 
-/** The README: title, intro, the table. No totals anywhere. */
-export function readme(list, state, today) {
-  const L = LISTS[list];
-  const lines = [
-    `# ${L.title}`,
-    '',
-    L.intro,
-    '',
-    list === 'internships' ? `Looking for full-time jobs out of school? See ${L.sibling}.` : `Looking for internships? See ${L.sibling}.`,
-    '',
-    `Last updated ${day(today)}, ${today.slice(0, 4)}.`,
-    '',
-    '| Company | Job | Location | Apply | Date posted |',
-    '| --- | --- | --- | --- | --- |',
-  ];
+const HEAD = ['| Company | Job | Location | Apply | Date posted |', '| --- | --- | --- | --- | --- |'];
+
+function table(state) {
+  const lines = [...HEAD];
   for (const r of state) {
     const job = r.closed ? `~~${cell(r.title, 200)}~~` : cell(r.title, 200);
     const apply = r.closed ? 'Closed' : `[Apply](${applyLink(r)})`;
     lines.push(`| ${cell(r.company)} | ${job} | ${cell(r.location)} | ${apply} | ${day(r.posted)} |`);
   }
   if (!state.length) lines.push('| No open jobs right now | | | | |');
-  lines.push('', `Built from the public list at ${BASE}/lists/${list}.json.`, '');
-  return lines.join('\n');
+  return lines;
 }
 
-async function main() {
-  const list = process.env.LIST;
-  if (!Object.hasOwn(LISTS, list)) throw new Error('LIST must be internships or new-grad');
-  const today = new Date().toISOString().slice(0, 10);
+/** The README: who it's for, internships, then new grad jobs. No totals anywhere. */
+export function readme(states, today) {
+  return [
+    '# Summer 2027 Cybersecurity and AI Security Internships',
+    '',
+    '**Security internships and new grad jobs, checked every day.** For students and people finishing school who want a first job in security. Security titles only, so you don\u2019t have to scroll past software and data science jobs.',
+    '',
+    `Last updated ${day(today)}, ${today.slice(0, 4)}. Jump to [internships](#internships) or [new grad jobs](#new-grad-jobs).`,
+    '',
+    '## How to use this list',
+    '',
+    '- **Newest first:** apply early, because many internships close once enough people apply.',
+    '- **Struck through:** the job closed in the last few days.',
+    `- **New ones by email:** sign up at [infosecjobs.io](${BASE}).`,
+    '- **Something wrong?** [Open an issue](../../issues) with the company and the job title.',
+    '',
+    '## Internships',
+    '',
+    ...table(states.internships),
+    '',
+    '## New grad jobs',
+    '',
+    'Full-time security jobs open to recent graduates and early career hires.',
+    '',
+    ...table(states['new-grad']),
+    '',
+    '## Get ready for the interview',
+    '',
+    'Our [free Security+ guide](https://github.com/infosecjobsio/Free-Security-Plus-SY0-801-Study-Guide) has 24 short labs. Reading a sign-in log and finding the attack is a good story to bring to an interview.',
+    '',
+    '---',
+    '',
+    `Built every day from [infosecjobs.io](${BASE}). Each link opens the job there with the employer\u2019s own apply link.`,
+    '',
+  ].join('\n');
+}
+
+async function rowsFor(list) {
   const res = await fetch(`${BASE}/lists/${list}.json`, { headers: { accept: 'application/json' }, redirect: 'error', signal: AbortSignal.timeout(30000) });
-  if (!res.ok) throw new Error(`list fetch failed: ${res.status}`);
+  if (!res.ok) throw new Error(`${list} fetch failed: ${res.status}`);
   const text = await res.text();
-  if (text.length > 5e6) throw new Error('list too large');
-  const rows = cleanRows(JSON.parse(text), LISTS[list].keep);
-  let prev = [];
-  try {
-    prev = JSON.parse(await readFile('data/jobs.json', 'utf8'));
-  } catch {}
-  // An empty list after a full one is more likely a bad day upstream than every job closing at once.
-  if (!rows.length && prev.filter(p => !p.closed).length > 5) return console.log('Empty list today; nothing changed.');
-  const state = merge(prev, rows, today);
-  await writeFile('data/jobs.json.tmp', `${JSON.stringify(state, null, 1)}\n`);
-  await rename('data/jobs.json.tmp', 'data/jobs.json');
-  await writeFile('README.md.tmp', readme(list, state, today));
+  if (text.length > 5e6) throw new Error(`${list} too large`);
+  return cleanRows(JSON.parse(text), LISTS[list].keep);
+}
+
+const FILES = Object.freeze({ internships: 'data/jobs.json', 'new-grad': 'data/new-grad.json' });
+
+async function main() {
+  const today = new Date().toISOString().slice(0, 10);
+  const states = {};
+  for (const [list, file] of Object.entries(FILES)) {
+    let prev = [];
+    try {
+      prev = JSON.parse(await readFile(file, 'utf8')).filter(p => p && onTopic(String(p.title)));
+    } catch {}
+    const rows = await rowsFor(list);
+    // An empty list after a full one is more likely a bad day upstream than every job closing at once.
+    if (!rows.length && prev.filter(p => !p.closed).length > 5) return console.log(`Empty ${list} list today; nothing changed.`);
+    states[list] = merge(prev, rows, today);
+  }
+  for (const [list, file] of Object.entries(FILES)) {
+    await writeFile(`${file}.tmp`, `${JSON.stringify(states[list], null, 1)}\n`);
+    await rename(`${file}.tmp`, file);
+  }
+  await writeFile('README.md.tmp', readme(states, today));
   await rename('README.md.tmp', 'README.md');
   console.log('README rebuilt.');
 }

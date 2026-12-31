@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { applyLink, cell, cleanRows, merge, readme, LISTS, CLOSED_KEEP_DAYS } from '../scripts/update.mjs';
+import { applyLink, cell, cleanRows, merge, readme, LISTS, CLOSED_KEEP_DAYS, onTopic } from '../scripts/update.mjs';
 
 const row = (id, posted, extra = {}) => ({ id, company: `Co ${id}`, title: `Security Intern ${id}`, location: 'Remote', url: `https://infosecjobs.io/jobs/${id}`, posted, ...extra });
 
@@ -32,16 +32,22 @@ test('a job that leaves is struck through, kept a few days, then dropped', () =>
 });
 
 test('README has the table, a closed mark, and no totals or em dashes', () => {
-  const md = readme('internships', merge([row('a', '2026-12-01', { closed: '2026-12-04' })], [row('b', '2026-12-02')], '2026-12-05'), '2026-12-05');
+  const md = readme({ internships: merge([row('a', '2026-12-01', { closed: '2026-12-04' })], [row('b', '2026-12-02')], '2026-12-05'), 'new-grad': [] }, '2026-12-05');
   assert.match(md, /^# Summer 2027 Cybersecurity and AI Security Internships$/m);
   assert.match(md, /\| Company \| Job \| Location \| Apply \| Date posted \|/);
   assert.match(md, /~~Security Intern a~~ .* \| Closed \|/);
   assert.doesNotMatch(md, /—/);
   assert.doesNotMatch(md, /\b\d+ (?:jobs|internships|openings|roles|listings)\b/i);
-  for (const L of Object.values(LISTS)) assert.doesNotMatch(L.title, /,/);
+  assert.match(md, /^## New grad jobs$/m);
+  for (const h of md.match(/^#+ .*$/gm)) assert.doesNotMatch(h, /,/);
 });
 
 test('apply links are the short GitHub list links, never long tagged ones', () => {
   assert.equal(applyLink({ id: 'soc-intern-at-acme-2c1abf', url: 'https://infosecjobs.io/jobs/soc-intern-at-acme-2c1abf' }), 'https://infosecjobs.io/j/2c1abf/gh');
   assert.equal(applyLink({ id: 'no-code-here', url: 'https://infosecjobs.io/jobs/no-code-here' }), 'https://infosecjobs.io/jobs/no-code-here');
+});
+
+test('only security titles stay', () => {
+  for (const yes of ['SOC Cybersecurity Intern', 'Intern, Identity and Access Management', 'Intern- IAM QA', 'AI Security Intern', 'Data Privacy Intern', 'Vulnerability Management Engineering Intern']) assert.equal(onTopic(yes), true, yes);
+  for (const no of ['Machine Learning Engineer Intern', 'Data Science Intern', 'Intern – Internal Audit', 'RF Engineering Internship – Defence & Security', 'Intern, Safety and Security', 'Associate Software Engineer']) assert.equal(onTopic(no), false, no);
 });

@@ -19,11 +19,9 @@ jobs:
           node-version: 22
       - run: node --test test/*.test.mjs
       - run: node scripts/update.mjs
-        env:
-          LIST: internships
       - name: Commit if changed
         run: |
-          git add README.md data/jobs.json
+          git add README.md data/jobs.json data/new-grad.json
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Daily update"
           git push
