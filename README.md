@@ -6,14 +6,14 @@ Last updated Dec 31, 2026. Jump to [internships](#internships) or [new grad jobs
 
 ## How to use this list
 
-- **Newest first:** apply early, because many internships close once enough people apply.
+- **Newest first:** by the day we added the job. Apply early, because many internships close once enough people apply.
 - **Struck through:** the job closed in the last few days.
 - **New ones by email:** sign up at [infosecjobs.io](https://infosecjobs.io).
 - **Something wrong?** [Open an issue](../../issues) with the company and the job title.
 
 ## Internships
 
-| Company | Job | Location | Apply | Date posted |
+| Company | Job | Location | Apply | Added |
 | --- | --- | --- | --- | --- |
 | Salesforce | Summer 2027 Intern – Product Management, Enterprise Security | California – San Francisco \+2 more | [Apply](https://infosecjobs.io/j/97fe43/gh) | Dec 29 |
 | OPSWAT | Information Security Awareness Intern | Ho Chi Minh City, Ho Chi Minh City, Vietnam | [Apply](https://infosecjobs.io/j/10656e/gh) | Dec 29 |
@@ -90,7 +90,7 @@ Last updated Dec 31, 2026. Jump to [internships](#internships) or [new grad jobs
 
 Full-time security jobs open to recent graduates and early career hires.
 
-| Company | Job | Location | Apply | Date posted |
+| Company | Job | Location | Apply | Added |
 | --- | --- | --- | --- | --- |
 | Federal Energy Regulatory Commission | IT Cybersecurity Specialist \(Recent Grad\) | District of Columbia, DC | [Apply](https://infosecjobs.io/j/90029b/gh) | Dec 17 |
 | Roblox | \[2027\] Security Software Engineer, Early Career | San Mateo, CA | [Apply](https://infosecjobs.io/j/d0934c/gh) | Dec 16 |

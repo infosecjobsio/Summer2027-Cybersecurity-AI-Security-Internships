@@ -34,7 +34,7 @@ test('a job that leaves is struck through, kept a few days, then dropped', () =>
 test('README has the table, a closed mark, and no totals or em dashes', () => {
   const md = readme({ internships: merge([row('a', '2026-12-01', { closed: '2026-12-04' })], [row('b', '2026-12-02')], '2026-12-05'), 'new-grad': [] }, '2026-12-05');
   assert.match(md, /^# Summer 2027 Cybersecurity and AI Security Internships$/m);
-  assert.match(md, /\| Company \| Job \| Location \| Apply \| Date posted \|/);
+  assert.match(md, /\| Company \| Job \| Location \| Apply \| Added \|/);
   assert.match(md, /~~Security Intern a~~ .* \| Closed \|/);
   assert.doesNotMatch(md, /—/);
   assert.doesNotMatch(md, /\b\d+ (?:jobs|internships|openings|roles|listings)\b/i);

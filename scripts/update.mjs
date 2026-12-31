@@ -70,7 +70,7 @@ export function applyLink(r) {
   return code ? `${BASE}/j/${code}/gh` : r.url;
 }
 
-const HEAD = ['| Company | Job | Location | Apply | Date posted |', '| --- | --- | --- | --- | --- |'];
+const HEAD = ['| Company | Job | Location | Apply | Added |', '| --- | --- | --- | --- | --- |'];
 
 function table(state) {
   const lines = [...HEAD];
@@ -94,7 +94,7 @@ export function readme(states, today) {
     '',
     '## How to use this list',
     '',
-    '- **Newest first:** apply early, because many internships close once enough people apply.',
+    '- **Newest first:** by the day we added the job. Apply early, because many internships close once enough people apply.',
     '- **Struck through:** the job closed in the last few days.',
     `- **New ones by email:** sign up at [infosecjobs.io](${BASE}).`,
     '- **Something wrong?** [Open an issue](../../issues) with the company and the job title.',
