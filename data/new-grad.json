@@ -27,15 +27,6 @@
   "closed": null
  },
  {
-  "id": "cybersecurity-software-engineer-new-grad-2027-at-applied-intuition-e6fafb",
-  "company": "Applied Intuition",
-  "title": "Cybersecurity Software Engineer – New Grad (2027)",
-  "location": "Sunnyvale",
-  "url": "https://infosecjobs.io/jobs/cybersecurity-software-engineer-new-grad-2027-at-applied-intuition-e6fafb",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
   "id": "new-graduate-engineer-security-software-starshield-at-spacex-c1fece",
   "company": "SpaceX",
   "title": "New Graduate Engineer, Security Software (Starshield)",
@@ -52,5 +43,14 @@
   "url": "https://infosecjobs.io/jobs/security-engineer-new-grad-at-stripe-d67635",
   "posted": "2026-11-20",
   "closed": null
+ },
+ {
+  "id": "cybersecurity-software-engineer-new-grad-2027-at-applied-intuition-e6fafb",
+  "company": "Applied Intuition",
+  "title": "Cybersecurity Software Engineer – New Grad (2027)",
+  "location": "Sunnyvale",
+  "url": "https://infosecjobs.io/jobs/cybersecurity-software-engineer-new-grad-2027-at-applied-intuition-e6fafb",
+  "posted": "2026-11-21",
+  "closed": "2026-12-31"
  }
 ]

@@ -95,9 +95,9 @@ Full-time security jobs open to recent graduates and early career hires.
 | Federal Energy Regulatory Commission | IT Cybersecurity Specialist \(Recent Grad\) | District of Columbia, DC | [Apply](https://infosecjobs.io/j/90029b/gh) | Dec 17 |
 | Roblox | \[2027\] Security Software Engineer, Early Career | San Mateo, CA | [Apply](https://infosecjobs.io/j/d0934c/gh) | Dec 16 |
 | Omnea | Security Associate | London | [Apply](https://infosecjobs.io/j/2ea73d/gh) | Nov 21 |
-| Applied Intuition | Cybersecurity Software Engineer – New Grad \(2027\) | Sunnyvale | [Apply](https://infosecjobs.io/j/e6fafb/gh) | Nov 21 |
 | SpaceX | New Graduate Engineer, Security Software \(Starshield\) | Washington, DC \+1 more | [Apply](https://infosecjobs.io/j/c1fece/gh) | Nov 20 |
 | Stripe | Security Engineer, New Grad | Dublin | [Apply](https://infosecjobs.io/j/d67635/gh) | Nov 20 |
+| Applied Intuition | ~~Cybersecurity Software Engineer – New Grad \(2027\)~~ | Sunnyvale | Closed | Nov 21 |
 
 ## Get ready for the interview
 
