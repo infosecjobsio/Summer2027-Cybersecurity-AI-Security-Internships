@@ -2,7 +2,7 @@
 
 **Security internships and new grad jobs, checked every day.** For students and people finishing school who want a first job in security. Security titles only, so you don’t have to scroll past software and data science jobs.
 
-Last updated Dec 31, 2026. Jump to [internships](#internships) or [new grad jobs](#new-grad-jobs).
+Last updated Jan 1, 2027. Jump to [internships](#internships) or [new grad jobs](#new-grad-jobs).
 
 ## How to use this list
 
@@ -15,6 +15,15 @@ Last updated Dec 31, 2026. Jump to [internships](#internships) or [new grad jobs
 
 | Company | Job | Location | Apply | Added |
 | --- | --- | --- | --- | --- |
+| First PREMIER Bank | PREMIER Information Security Intern | Sioux Falls, SD | [Apply](https://infosecjobs.io/j/1c2f63/gh) | Jan 1 |
+| Tevora | Cybersecurity Internship Summer 2027 – Threat | Irvine, CA | [Apply](https://infosecjobs.io/j/0fb479/gh) | Jan 1 |
+| Tevora | Cybersecurity Internship Summer 2027 – Solutions | Irvine, CA | [Apply](https://infosecjobs.io/j/152b35/gh) | Jan 1 |
+| Tevora | Cybersecurity Internship Summer 2027 – Systems and Organizations Controls \(SOC\) | Irvine, CA | [Apply](https://infosecjobs.io/j/223266/gh) | Jan 1 |
+| Tevora | Cybersecurity Internship Summer 2027 – Payments | Fairfax, VA | [Apply](https://infosecjobs.io/j/6ef0d7/gh) | Jan 1 |
+| Tevora | Cybersecurity Internship Summer 2027 – International Organization for Standardization \(ISO\) | Irvine, CA | [Apply](https://infosecjobs.io/j/163a68/gh) | Jan 1 |
+| Tevora | Cybersecurity Internship Summer 2027 – Healthcare | Irvine, CA | [Apply](https://infosecjobs.io/j/a96fa9/gh) | Jan 1 |
+| Tevora | Cybersecurity Internship Summer2027 – Federal | Fairfax, VA | [Apply](https://infosecjobs.io/j/582a36/gh) | Jan 1 |
+| Tevora | Cybersecurity Internship Summer 2027 – Enterprise Risk Management | Irvine, CA | [Apply](https://infosecjobs.io/j/302423/gh) | Jan 1 |
 | Salesforce | Summer 2027 Intern – Product Management, Enterprise Security | California – San Francisco \+2 more | [Apply](https://infosecjobs.io/j/97fe43/gh) | Dec 29 |
 | OPSWAT | Information Security Awareness Intern | Ho Chi Minh City, Ho Chi Minh City, Vietnam | [Apply](https://infosecjobs.io/j/10656e/gh) | Dec 29 |
 | OPSWAT | Security Operations Intern | Ho Chi Minh City, Ho Chi Minh City, Vietnam | [Apply](https://infosecjobs.io/j/10a297/gh) | Dec 29 |
@@ -32,7 +41,6 @@ Last updated Dec 31, 2026. Jump to [internships](#internships) or [new grad jobs
 | ProArch | Cybersecurity Intern – Security Consulting | Atlanta, GA | [Apply](https://infosecjobs.io/j/87aec7/gh) | Dec 27 |
 | Nintendo | Intern – Software Engineer, Platform Security \(NTD\) | Redmond, WA | [Apply](https://infosecjobs.io/j/0c1829/gh) | Dec 26 |
 | Snowflake | Software Engineer Intern – Warsaw Security | PL-Warsaw-Lixa C | [Apply](https://infosecjobs.io/j/8e7ce2/gh) | Dec 24 |
-| Robinhood | Security Risk Management Intern \(Summer 2027\) | Menlo Park, CA | [Apply](https://infosecjobs.io/j/c19559/gh) | Dec 22 |
 | The New York Times | Program Operations Intern, Global Security | New York, NY | [Apply](https://infosecjobs.io/j/13c17a/gh) | Dec 21 |
 | CloudSEK | Security Researcher – Intern | Bengaluru, Karnataka, India | [Apply](https://infosecjobs.io/j/46917e/gh) | Dec 21 |
 | Ambiq Micro | MCU Software Security Summer Intern | Austin, TX | [Apply](https://infosecjobs.io/j/264d08/gh) | Dec 18 |
@@ -40,15 +48,10 @@ Last updated Dec 31, 2026. Jump to [internships](#internships) or [new grad jobs
 | GoFundMe | Infrastructure Security Intern \(2027\) | San Francisco, CA | [Apply](https://infosecjobs.io/j/70f25d/gh) | Dec 18 |
 | Maki | Security Engineer – Final year Intern | Paris | [Apply](https://infosecjobs.io/j/d746c7/gh) | Dec 17 |
 | The New York Times | Cybersecurity Intern | New York, NY | [Apply](https://infosecjobs.io/j/55de7d/gh) | Dec 17 |
-| Navy Federal Credit Union | Summer Associate Internship \(Identity \& Access Management\) | Vienna, VA \+1 more | [Apply](https://infosecjobs.io/j/855580/gh) | Dec 9 |
-| Navy Federal Credit Union | Summer Associate Internship \(Technical Risk Analyst – Security\) | Vienna, VA \+2 more | [Apply](https://infosecjobs.io/j/2c19ad/gh) | Dec 9 |
-| Navy Federal Credit Union | Summer Associate Internship \(Technical Risk Analyst – Security Regulatory Compliance\) | Vienna, VA \+2 more | [Apply](https://infosecjobs.io/j/d32c37/gh) | Dec 9 |
-| Navy Federal Credit Union | Summer Associate Internship \(Security Standards Governance\) | Vienna, VA | [Apply](https://infosecjobs.io/j/a233f3/gh) | Dec 9 |
 | Caesars Entertainment | SOC Cybersecurity Intern \(Las Vegas\) | Las Vegas, NV | [Apply](https://infosecjobs.io/j/2ab3e6/gh) | Dec 9 |
 | Heartflow | Information Security Analyst Intern \(Summer 2027\) | San Francisco, CA | [Apply](https://infosecjobs.io/j/433e5a/gh) | Dec 8 |
 | Copart | Vulnerability Management Engineering Intern | Dallas, TX – Headquarters | [Apply](https://infosecjobs.io/j/dfc17b/gh) | Dec 8 |
 | Airbnb | Legal Intern, Privacy | United States | [Apply](https://infosecjobs.io/j/6623c8/gh) | Dec 2 |
-| Robinhood | Enterprise Security Intern \(Summer 2027\) | Menlo Park, CA | [Apply](https://infosecjobs.io/j/96e200/gh) | Dec 1 |
 | Robinhood | Product Regulatory and Privacy Intern \(Summer 2027\) | New York, NY \+1 more | [Apply](https://infosecjobs.io/j/d52e8e/gh) | Dec 1 |
 | Snorkel AI | Research Internship – Open Benchmarks Red Team | San Francisco, CA \(Hybrid\) | [Apply](https://infosecjobs.io/j/b8349a/gh) | Dec 1 |
 | CloudSEK | Customer Threat Advisor – Intern \(Offensive\) | Bengaluru, Karnataka, India | [Apply](https://infosecjobs.io/j/5b1976/gh) | Nov 29 |
@@ -78,12 +81,18 @@ Last updated Dec 31, 2026. Jump to [internships](#internships) or [new grad jobs
 | Riot Games | Anti-Cheat Engineering Intern \(Masters/PhD\) – Summer 2027 | Los Angeles | [Apply](https://infosecjobs.io/j/45a178/gh) | Nov 20 |
 | Figma | PhD Intern, Security Engineer \(2027\) | San Francisco, CA \+1 more | [Apply](https://infosecjobs.io/j/304f39/gh) | Nov 20 |
 | Honeywell Aerospace | ~~Cyber Security Intern – Summer 2027~~ | United States | Closed | Dec 27 |
+| Robinhood | ~~Security Risk Management Intern \(Summer 2027\)~~ | Menlo Park, CA | Closed | Dec 22 |
 | Blue Sky Innovators | ~~DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible~~ | Reston, VA | Closed | Dec 11 |
+| Navy Federal Credit Union | ~~Summer Associate Internship \(Identity \& Access Management\)~~ | Vienna, VA \+1 more | Closed | Dec 9 |
+| Navy Federal Credit Union | ~~Summer Associate Internship \(Technical Risk Analyst – Security\)~~ | Vienna, VA \+2 more | Closed | Dec 9 |
+| Navy Federal Credit Union | ~~Summer Associate Internship \(Technical Risk Analyst – Security Regulatory Compliance\)~~ | Vienna, VA \+2 more | Closed | Dec 9 |
+| Navy Federal Credit Union | ~~Summer Associate Internship \(Security Standards Governance\)~~ | Vienna, VA | Closed | Dec 9 |
 | Navy Federal Credit Union | ~~Summer Associate Internship \(Product Security Engineer\)~~ | Vienna, VA | Closed | Dec 9 |
 | Navy Federal Credit Union | ~~Summer Associate Internship \(Security Automation\)~~ | Vienna, VA | Closed | Dec 9 |
 | Navy Federal Credit Union | ~~Summer Associate Internship \(Information Security Analyst\)~~ | Vienna, VA | Closed | Dec 9 |
 | Navy Federal Credit Union | ~~Summer Associate Internship \(Security Workflow Engineer\)~~ | Vienna, VA | Closed | Dec 9 |
 | Navy Federal Credit Union | ~~Summer Associate Internship \(Product Security Engineer\)~~ | Vienna, VA | Closed | Dec 9 |
+| Robinhood | ~~Enterprise Security Intern \(Summer 2027\)~~ | Menlo Park, CA | Closed | Dec 1 |
 | DV Trading | ~~Security Engineer Intern – Summer 2027~~ | London | Closed | Nov 21 |
 
 ## New grad jobs
